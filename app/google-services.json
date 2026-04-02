@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634046527751",
+    "project_id": "builddecisions",
+    "storage_bucket": "builddecisions.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634046527751:android:0999edac7c126b2e8aeda2",
+        "android_client_info": {
+          "package_name": "com.buildingdecc.BuildDecisions"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1GvdTqcuMpqrIyzpmHbYabdEGO_DYCQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
